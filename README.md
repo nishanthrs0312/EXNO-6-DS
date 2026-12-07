@@ -83,3 +83,5 @@ print("Data Visualization Completed Successfully")
 Thus, data visualization was successfully performed using the Seaborn library on the Titanic dataset. Various plots were generated to identify passenger survival patterns and relationships between different attributes.
 
 # Summary:
+
+I learned how to perform data visualization using Python's Seaborn library along with Pandas and Matplotlib. I imported the Titanic dataset and analyzed passenger survival patterns using different visualization techniques such as count plots, bar plots, histograms, and heatmaps. I visualized survival counts, survival rates based on gender and passenger class, and age distribution. I also used a correlation heatmap to understand the relationships between different numerical features. Through this experiment, I gained practical knowledge of visualizing and interpreting data effectively using Seaborn.
